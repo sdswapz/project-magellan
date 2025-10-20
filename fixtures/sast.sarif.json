@@ -1,0 +1,67 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "CodeQL",
+          "version": "2.15.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "js/xss",
+          "message": {
+            "text": "Cross-site scripting vulnerability due to user-provided value"
+          },
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/handlers/UserHandler.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 42,
+                  "startColumn": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "cwe": "CWE-79",
+            "severity": "high"
+          }
+        },
+        {
+          "ruleId": "java/sql-injection",
+          "message": {
+            "text": "This query is vulnerable to SQL injection"
+          },
+          "level": "error",
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/dao/UserDAO.java",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 89,
+                  "startColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "cwe": "CWE-89",
+            "severity": "critical"
+          }
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,83 @@
+[
+  {
+    "framework": "iso27001",
+    "control_ref": "A.9.1.1",
+    "title": "Access control policy",
+    "description": "An access control policy shall be established, documented and reviewed based on business and information security requirements.",
+    "category": "Access Control",
+    "mapping_key": "access_control_policy"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.9.2.1",
+    "title": "User registration and de-registration",
+    "description": "A formal user registration and de-registration process shall be implemented to enable assignment of access rights.",
+    "category": "Access Control",
+    "mapping_key": "user_lifecycle"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.9.4.1",
+    "title": "Information access restriction",
+    "description": "Access to information and application system functions shall be restricted in accordance with the access control policy.",
+    "category": "Access Control",
+    "mapping_key": "access_restriction"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.12.1.1",
+    "title": "Documented operating procedures",
+    "description": "Operating procedures shall be documented and made available to all users who need them.",
+    "category": "Operations Security",
+    "mapping_key": "operating_procedures"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.12.2.1",
+    "title": "Controls against malware",
+    "description": "Detection, prevention and recovery controls to protect against malware shall be implemented, combined with appropriate user awareness.",
+    "category": "Operations Security",
+    "mapping_key": "malware_protection"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.12.6.1",
+    "title": "Management of technical vulnerabilities",
+    "description": "Information about technical vulnerabilities of information systems being used shall be obtained in a timely fashion.",
+    "category": "Operations Security",
+    "mapping_key": "vulnerability_management"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.13.1.1",
+    "title": "Network controls",
+    "description": "Networks shall be managed and controlled to protect information in systems and applications.",
+    "category": "Communications Security",
+    "mapping_key": "network_security"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.14.2.1",
+    "title": "Secure development policy",
+    "description": "Rules for the development of software and systems shall be established and applied to developments within the organization.",
+    "category": "System Acquisition",
+    "mapping_key": "secure_development"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.16.1.1",
+    "title": "Responsibilities and procedures",
+    "description": "Management responsibilities and procedures shall be established to ensure a quick, effective and orderly response to information security incidents.",
+    "category": "Incident Management",
+    "mapping_key": "incident_response"
+  },
+  {
+    "framework": "iso27001",
+    "control_ref": "A.18.1.1",
+    "title": "Identification of applicable legislation",
+    "description": "All relevant legislative statutory, regulatory, contractual requirements and the organization's approach to meet these requirements shall be explicitly identified.",
+    "category": "Compliance",
+    "mapping_key": "legal_compliance"
+  }
+]
+
